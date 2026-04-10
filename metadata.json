@@ -1,0 +1,5 @@
+{
+  "name": "VietVoice AI",
+  "description": "Ứng dụng chuyển đổi văn bản thành giọng nói AI chất lượng cao, tối ưu cho tiếng Việt sử dụng công nghệ Gemini Multimodal Live.",
+  "requestFramePermissions": ["microphone"]
+}
